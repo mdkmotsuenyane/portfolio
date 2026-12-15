@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | MDK Motsuenyane</title>
+  <meta name="description" content="About MDK Motsuenyane — IT Software Development student building full-stack, database-driven applications.">
+  <meta name="theme-color" content="#02020c">
+
+  <meta property="og:title" content="About | MDK Motsuenyane">
+  <meta property="og:description" content="IT Software Development student building full-stack, database-driven software.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mdkmotsuenyane.co.za/about.html">
+  <meta property="og:image" content="https://mdkmotsuenyane.co.za/_images/facebook-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://mdkmotsuenyane.co.za/about.html">
+  <link rel="stylesheet" href="css_assets/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="_images/logo.png" type="image/png">
+  <script defer src="js_assets/script.js"></script>
+</head>
+<!-- Floating CV tab  -->
+  <a class="cv-side-tab" href="_docs/cv.pdf" target="_blank" rel="noopener noreferrer">
+    <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+    <span>Check My CV</span>
+  </a>
+
+  <header>
+    <nav class="header-nav" aria-label="Main">
+      <a class="nav-logo" href="index.html" aria-label="Home">
+        <img class="logo" src="_images/logo.png" alt="" width="90" height="50">
+      </a>
+
+      <button class="nav-toggle" id="navToggle"
+              aria-label="Toggle navigation menu"
+              aria-controls="navLinks" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="experience.html">Experience</a>
+        <a class="nav-contact-mobile" href="contact.html">Let's Talk &rarr;</a>
+      </div>
+
+      <a class="nav-contact" href="contact.html">Let's Talk &rarr;</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="about-hero">
+      <img class="about-image" src="_images/me.jpg"
+           alt="MDK Motsuenyane, software developer"
+           width="400" height="400" decoding="async">
+      <div class="about-intro">
+        <p class="hero-role"><span class="comment-slash">//</span> WHY HIRE ME</p>
+        <h1>I build software that <span class="comment-slash">works</span>.</h1>
+        <p>I'm Mokadi Motsuenyane, an IT Software Development student who ships full-stack,
+           database-driven applications end to end. Not just tutorials and coursework: real systems with schemas,
+           logic, and working interfaces.</p>
+        <div class="hero-actions about-actions">
+          <a class="cta-button cta-primary" href="projects.html">
+            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> See My Work
+          </a>
+          <a class="cta-button" href="contact.html">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i> Hire Me
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proof Grid -->
+    <section class="about-grid">
+      <article class="card about-card">
+        <i class="fa-solid fa-layer-group card-icon" aria-hidden="true"></i>
+        <h3>End-to-End Ownership</h3>
+        <p>I take features from database schema and back-end
+           logic all the way to the front-end interface — no waiting around for someone else to glue it together.</p>
+      </article>
+
+      <article class="card about-card">
+        <i class="fa-solid fa-database card-icon" aria-hidden="true"></i>
+        <h3>Data-First Thinking</h3>
+        <p>Good software starts with a clean data model. I design relational schemas in SQL before writing UI,
+           so the app scales instead of breaking.</p>
+      </article>
+
+      <article class="card about-card">
+        <i class="fa-solid fa-code-branch card-icon" aria-hidden="true"></i>
+        <h3>Shipped Real Projects</h3>
+        <p>Built <strong>iNdlela</strong> (ASP.NET Core / C# / SQL), <strong>SecureIQ_Africa</strong> (Python chatbot), and client sites for construction and dental businesses.</p>
+      </article>
+
+      <article class="card about-card">
+        <i class="fa-solid fa-lightbulb card-icon" aria-hidden="true"></i>
+        <h3>I Solve Business Needs</h3>
+        <p>I don't just write code for the sake of it — I translate real business problems into practical software that saves time, organizes data, and serves actual customers.</p>
+      </article>
+
+      <article class="card about-card">
+        <i class="fa-solid fa-server card-icon" aria-hidden="true"></i>
+        <h3>I Build &amp; Host Websites</h3>
+        <p>From front-end design to deployment, I build responsive sites and get them live and hosted so businesses have a real presence on the web.</p>
+      </article>
+
+      <article class="card about-card">
+        <i class="fa-solid fa-bolt card-icon" aria-hidden="true"></i>
+        <h3>Fast Learner, Zero Ego</h3>
+        <p>I debug by reading the actual error, ask questions early, and adapt quickly to whatever stack or codebase your team uses.</p>
+      </article>
+    </section>
+
+    <!-- How I Build -->
+    <section class="about-process">
+      <h2>How I <span class="comment-slash">Build</span>.</h2>
+      <div class="process-steps">
+        <div class="process-step card">
+          <span class="step-num">01</span>
+          <h3>Model the data</h3>
+          <p>Map tables, relationships, and constraints first. If the database is messy, no amount of UI is saving it.</p>
+        </div>
+        <div class="process-step card">
+          <span class="step-num">02</span>
+          <h3>Build the logic</h3>
+          <p>Write back-end endpoints and business rules that handle real edge cases, not just the happy path.</p>
+        </div>
+        <div class="process-step card">
+          <span class="step-num">03</span>
+          <h3>Ship the interface</h3>
+          <p>Connect a clean, responsive front-end and test it against actual user flows before calling it done.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Lab: Live SQL Sandbox -->
+    <section class="about-lab">
+      <div class="lab-header">
+        <div>
+          <p class="hero-role"><span class="comment-slash">//</span> INTERACTIVE DEMO</p>
+          <h2>Try a live query, proof I build working <span class="comment-slash">systems</span>.</h2>
+          <p class="lab-sub">Click a command to run it against the mock <code>projects</code> database. Watch the UI update live.</p>
+        </div>
+        <div class="lab-stats">
+          <span class="lab-badge" id="dbStatus">DB: ONLINE</span>
+          <span class="lab-badge" id="rowCount">ROWS: 4</span>
+        </div>
+      </div>
+
+      <div class="lab-grid">
+        <div class="lab-console card">
+          <div class="console-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="console-title">mdk_sandbox.sql</span>
+          </div>
+
+          <pre class="console-output" id="sqlOutput"><span class="c-muted">-- Select a query below or type a preset to run</span></pre>
+
+          <div class="lab-controls">
+            <button class="lab-btn" data-sql="all">SELECT * FROM projects</button>
+            <button class="lab-btn" data-sql="featured">SELECT * WHERE featured = 1</button>
+            <button class="lab-btn" data-sql="insert">INSERT new project</button>
+            <button class="lab-btn lab-btn--danger" data-sql="reset">RESET DB</button>
+          </div>
+        </div>
+
+        <div class="lab-output card">
+          <div class="lab-output-header">
+            <h3>Live Application Feed</h3>
+            <span class="lab-hint">Real-time state from JS array</span>
+          </div>
+          <div class="lab-table-wrap">
+            <table class="lab-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Project</th>
+                  <th>Stack</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="projectTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom split -->
+    <section class="about-bottom">
+      <div class="about-note card">
+        <h3>Off the clock</h3>
+        <p>When I'm not coding, I'm usually breaking things in Docker just to see how they work, or explaining to non-tech friends why "turn it off and on again" is genuinely solid engineering advice.</p>
+      </div>
+
+      <div class="stats">
+        <dl class="stats-list">
+          <div class="stat">
+            <dt>Location</dt>
+            <dd>Gauteng, South Africa</dd>
+          </div>
+          <div class="stat">
+            <dt>Work Mode</dt>
+            <dd>Hybrid / Onsite / Remote</dd>
+          </div>
+          <div class="stat">
+            <dt>Projects Built</dt>
+            <dd>9+ systems &amp; client sites</dd>
+          </div>
+          <div class="stat">
+            <dt>Open To</dt>
+            <dd>Internships &amp; Junior Roles</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Copyright &copy; <span id="year">2027</span> MDK Motsuenyane. All rights reserved.</p>
+  </footer>
+</body>
+</html>
