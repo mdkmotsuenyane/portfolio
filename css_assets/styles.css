@@ -2279,3 +2279,19 @@ body::before {
     display: none;
   }
 }
+/* Single centered Email button in contact hero */
+@media (max-width: 720px) {
+  .contact-quick-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--space-sm);
+  }
+
+  .contact-quick-actions .cta-button {
+    width: auto;
+    min-width: 180px;
+    padding: 11px 24px;
+    font-size: 0.9rem;
+    justify-content: center;
+  }
+}
