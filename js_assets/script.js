@@ -5,7 +5,7 @@
    ============================================================ */
 
 /* ============================================================
-   0. PAGE LOADER
+   0. PAGE LOADER (runs immediately, before DOMContentLoaded)
    ============================================================ */
 (function initPageLoader() {
   if (document.getElementById('pageLoader')) return;
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'Escape') closeMenu();
     });
 
-    // Swipe up/left on the open menu to close it (touch)
+    // Swipe up/left on open menu to close it (touch)
     let touchStartX = 0;
     let touchStartY = 0;
     navLinks.addEventListener('touchstart', (e) => {
@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- 6. Scroll Reveal Animations ---------- */
   const autoRevealTargets = document.querySelectorAll(
-    '.about-grid, .process-steps, .projects-grid, .projects-list, .card-grid, .stack-list, .stats-list, .experience-timeline'
+    '.about-grid, .process-steps, .projects-grid, .projects-list, .card-grid, .stack-list, .stats-list, .experience-timeline, .stack-groups'
   );
   autoRevealTargets.forEach(el => el.classList.add('reveal-stagger'));
 
@@ -186,7 +186,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   interactiveCards.forEach(card => {
     if (isTouch) {
-      // Touch press glow
       card.addEventListener('touchstart', (e) => {
         const rect = card.getBoundingClientRect();
         const t = e.touches[0];
@@ -234,7 +233,6 @@ document.addEventListener('DOMContentLoaded', () => {
       el.appendChild(ripple);
       setTimeout(() => ripple.remove(), 600);
 
-      // Short haptic tap on supported mobile browsers
       if (isTouch && navigator.vibrate) {
         navigator.vibrate(8);
       }
@@ -295,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const animateCount = (el) => {
     const text = el.textContent.trim();
 
-    // Special case: year range like "Since 2025" — animate from 1965 to 2025
+    // Year range like "Since 2025" — animate from 1965 to 2025
     const yearMatch = text.match(/(19\d{2}|20\d{2})/);
     if (yearMatch && text.toLowerCase().includes('since')) {
       const targetYear = parseInt(yearMatch[1], 10);
@@ -320,7 +318,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    // Standard numeric count
+    // Standard numeric count (e.g. "9+ systems")
     const match = text.match(/(\d+)/);
     if (!match) return;
 
@@ -478,7 +476,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* ---------- 15. Page Exit Transition (desktop only — mobile feels laggy) ---------- */
+  /* ---------- 15. Page Exit Transition (desktop only) ---------- */
   if (!reducedMotion && !isTouch) {
     document.querySelectorAll('a[href$=".html"]').forEach(link => {
       link.addEventListener('click', (e) => {
@@ -519,5 +517,78 @@ document.addEventListener('DOMContentLoaded', () => {
       gPressed = false;
     }
   });
+
+  /* ---------- 17. Contact Form Validation, Loading State & Char Counter ---------- */
+  const contactForm = document.getElementById('contactForm');
+  const nameInput = document.getElementById('name');
+  const emailInput = document.getElementById('email');
+  const messageInput = document.getElementById('message');
+  const submitBtn = document.getElementById('submitBtn');
+  const formStatus = document.getElementById('formStatus');
+  const charCount = document.getElementById('charCount');
+
+  if (contactForm) {
+    // Character counter
+    if (messageInput && charCount) {
+      const updateCount = () => {
+        charCount.textContent = `${messageInput.value.length} / 1000`;
+      };
+      messageInput.addEventListener('input', updateCount);
+      updateCount();
+    }
+
+    // Live clear errors as user types
+    [nameInput, emailInput, messageInput].forEach(input => {
+      if (!input) return;
+      input.addEventListener('input', () => {
+        input.classList.remove('is-invalid');
+        const errEl = document.getElementById(input.id + 'Error');
+        if (errEl) errEl.textContent = '';
+      });
+    });
+
+    contactForm.addEventListener('submit', (e) => {
+      let valid = true;
+
+      const setError = (input, errId, msg) => {
+        valid = false;
+        input.classList.add('is-invalid');
+        const el = document.getElementById(errId);
+        if (el) el.textContent = msg;
+      };
+
+      if (!nameInput.value.trim() || nameInput.value.trim().length < 2) {
+        setError(nameInput, 'nameError', 'Please enter your name.');
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(emailInput.value.trim())) {
+        setError(emailInput, 'emailError', 'Enter a valid email address.');
+      }
+
+      if (messageInput.value.trim().length < 10) {
+        setError(messageInput, 'messageError', 'Message must be at least 10 characters.');
+      }
+
+      if (!valid) {
+        e.preventDefault();
+        if (formStatus) {
+          formStatus.textContent = 'Please fix the highlighted fields.';
+          formStatus.className = 'form-status is-error';
+        }
+        return;
+      }
+
+      // Show sending state
+      if (submitBtn) {
+        submitBtn.classList.add('is-loading');
+        submitBtn.disabled = true;
+      }
+      if (formStatus) {
+        formStatus.textContent = 'Sending your message...';
+        formStatus.className = 'form-status is-sending';
+      }
+    });
+  }
 
 });

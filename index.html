@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home | MDK Motsuenyane</title>
-  <meta name="description" content="Professional software development services. Building practical solutions for real-world problems.">
-  <meta name="theme-color" content="#000000">
+  <meta name="description" content="MDK Motsuenyane — IT Software Development student and full-stack developer building practical, database-driven applications.">
+  <meta name="theme-color" content="#02020c">
 
   <meta property="og:title" content="MDK Motsuenyane | Software Developer">
-  <meta property="og:description" content="Professional software development services.">
+  <meta property="og:description" content="IT Software Development student building full-stack, database-driven applications.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mdkmotsuenyane.co.za/">
   <meta property="og:image" content="https://mdkmotsuenyane.co.za/_images/facebook-share.jpg">
@@ -18,131 +18,187 @@
   <link rel="stylesheet" href="css_assets/styles.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-  <link rel="icon" href="_images/logo.png" type="image/jpeg">
+  <link rel="icon" href="_images/logo.png" type="image/png">
   <script defer src="js_assets/script.js"></script>
 </head>
 <body>
 
-<header>
-  <nav class="header-nav" aria-label="Main">
-    <a class="nav-logo" href="index.html" aria-label="Home">
-      <img class="logo" src="_images/logo.png" alt="" width="90" height="50">
-    </a>
+  <header>
+    <nav class="header-nav" aria-label="Main">
+      <a class="nav-logo" href="index.html" aria-label="Home">
+        <img class="logo" src="_images/logo.png" alt="" width="90" height="50">
+      </a>
 
-    <button class="nav-toggle" id="navToggle"
-            aria-label="Toggle navigation menu"
-            aria-controls="navLinks" aria-expanded="false">
-      <i class="fa-solid fa-bars" aria-hidden="true"></i>
-    </button>
+      <button class="nav-toggle" id="navToggle"
+              aria-label="Toggle navigation menu"
+              aria-controls="navLinks" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
 
-    <div class="nav-links" id="navLinks">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="projects.html">Projects</a>
-      <a href="about.html">About</a>
-      <a href="experience.html">Experience</a>
-      <a class="nav-contact-mobile" href="contact.html" >Let's Talk &rarr;</a>
-    </div>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a class="nav-contact-mobile" href="contact.html">Let's Talk &rarr;</a>
+      </div>
 
-    <a class="nav-contact" href="contact.html">Let's Talk &rarr;</a>
-  </nav>
-</header>
-<main id="main" tabindex="-1">
+      <a class="nav-contact" href="contact.html">Let's Talk &rarr;</a>
+    </nav>
+  </header>
 
-  <section class="hero">
-    <p class="hero-intro">Hello World. I'm</p>
-    <h1>Mokadi Motsuenyane</h1>
-    <p class="hero-role">// Software Developer</p>
-    <p class="hero-availability">Open to internships &amp; junior developer opportunities</p>
+  <main id="main" tabindex="-1">
 
-    <div class="hero-actions">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-intro">Hello World. I'm</p>
+      <h1>MDK Motsuenyane</h1>
+      <p class="hero-role">// Software Developer</p>
+      <p class="hero-availability">
+        <span class="status-dot" aria-hidden="true"></span>
+        Open to internships &amp; junior developer opportunities
+      </p>
+
+      <div class="hero-actions">
+        <a class="cta-button cta-primary" href="contact.html">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i> Let's Talk
+        </a>
+        <a class="cta-button" href="projects.html">
+          <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> View My Work
+        </a>
+      </div>
+    </section>
+
+    <!-- Positioning -->
+    <section class="intro">
+      <h2>Building practical software.<span class="comment-slash"> Solving real problems</span>.</h2>
+      <p>IT Software Development student focused on full-stack development,
+         application design and database-driven solutions.</p>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-projects">
+      <h2>Selected <span class="comment-slash">Projects</span>.</h2>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="_images/indlela.png" alt="iNdlela event management dashboard">
+          <h3>iNdlela</h3>
+          <p>A practical event management solution for organizing and tracking events.</p>
+          <ul class="tag-list">
+            <li>ASP.NET Core</li>
+            <li>C#</li>
+            <li>SQL</li>
+          </ul>
+          <a href="https://github.com/mdkmotsuenyane/RaceDay"
+             class="project-link" target="_blank" rel="noopener noreferrer">
+            View Project &rarr;
+          </a>
+        </article>
+
+        <article class="project-card">
+          <img src="_images/secureiq.jpg" alt="SecureIQ Africa cybersecurity chatbot interface">
+          <h3>SecureIQ_Africa</h3>
+          <p>A cybersecurity awareness chatbot that improves security knowledge through natural language interactions and interactive quizzes.</p>
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>NLP</li>
+          </ul>
+          <a href="https://github.com/mdkmotsuenyane/SecureIQ_Africa"
+             class="project-link" target="_blank" rel="noopener noreferrer">
+            View Project &rarr;
+          </a>
+        </article>
+      </div>
+
+      <a href="projects.html" class="project-link">Explore all projects &rarr;</a>
+    </section>
+
+    <!-- What I Do -->
+    <section class="services">
+      <h2>What I <span class="comment-slash">Do</span>.</h2>
+      <div class="card-grid">
+        <article class="card">
+          <i class="fa-solid fa-layer-group card-icon" aria-hidden="true"></i>
+          <h3>Full-Stack Development</h3>
+          <p>From front-end interfaces to back-end logic and databases — I build complete, working features end to end.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-pen-ruler card-icon" aria-hidden="true"></i>
+          <h3>Application Design</h3>
+          <p>Turning requirements into clear, usable software — structure, flow, and interfaces that make sense.</p>
+        </article>
+        <article class="card">
+          <i class="fa-solid fa-database card-icon" aria-hidden="true"></i>
+          <h3>Database-Driven Solutions</h3>
+          <p>Schema design, queries, and data integrity — reliable storage behind every application.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- My Stack (Grouped) -->
+    <section class="stack">
+      <h2>My <span class="comment-slash">Stack</span>.</h2>
+
+      <div class="stack-groups">
+
+        <div class="stack-group">
+          <h3 class="stack-group-title">Frontend</h3>
+          <ul class="stack-list">
+            <li tabindex="0"><i class="devicon-html5-plain colored" aria-hidden="true"></i><span class="stack-name">HTML</span></li>
+            <li tabindex="0"><i class="devicon-css3-plain colored" aria-hidden="true"></i><span class="stack-name">CSS</span></li>
+            <li tabindex="0"><i class="devicon-javascript-plain colored" aria-hidden="true"></i><span class="stack-name">JavaScript</span></li>
+            <li tabindex="0"><i class="devicon-bootstrap-plain colored" aria-hidden="true"></i><span class="stack-name">Bootstrap</span></li>
+            <li tabindex="0"><i class="fa-brands fa-figma" aria-hidden="true"></i><span class="stack-name">Figma</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="stack-group-title">Backend &amp; Desktop</h3>
+          <ul class="stack-list">
+            <li tabindex="0"><i class="devicon-csharp-plain colored" aria-hidden="true"></i><span class="stack-name">C#</span></li>
+            <li tabindex="0"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i><span class="stack-name">ASP.NET Core</span></li>
+            <li tabindex="0"><i class="devicon-dot-net-plain-wordmark colored" aria-hidden="true"></i><span class="stack-name">.NET Framework</span></li>
+            <li tabindex="0"><i class="fa-solid fa-window-maximize" aria-hidden="true"></i><span class="stack-name">XAML</span></li>
+            <li tabindex="0"><i class="devicon-python-plain colored" aria-hidden="true"></i><span class="stack-name">Python</span></li>
+            <li tabindex="0"><i class="devicon-java-plain colored" aria-hidden="true"></i><span class="stack-name">Java</span></li>
+            <li tabindex="0"><i class="devicon-php-plain colored" aria-hidden="true"></i><span class="stack-name">PHP</span></li>
+            <li tabindex="0"><i class="devicon-kotlin-plain colored" aria-hidden="true"></i><span class="stack-name">Kotlin</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="stack-group-title">Databases</h3>
+          <ul class="stack-list">
+            <li tabindex="0"><i class="devicon-mysql-plain colored" aria-hidden="true"></i><span class="stack-name">MySQL</span></li>
+            <li tabindex="0"><i class="devicon-oracle-original colored" aria-hidden="true"></i><span class="stack-name">Oracle DB</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-group">
+          <h3 class="stack-group-title">Tools, Cloud &amp; DevOps</h3>
+          <ul class="stack-list">
+            <li tabindex="0"><i class="devicon-git-plain colored" aria-hidden="true"></i><span class="stack-name">Git</span></li>
+            <li tabindex="0"><i class="devicon-github-original" aria-hidden="true"></i><span class="stack-name">GitHub</span></li>
+            <li tabindex="0"><i class="devicon-docker-plain colored" aria-hidden="true"></i><span class="stack-name">Docker</span></li>
+            <li tabindex="0"><i class="devicon-azure-plain colored" aria-hidden="true"></i><span class="stack-name">Azure</span></li>
+            <li tabindex="0"><i class="devicon-amazonwebservices-plain-wordmark colored" aria-hidden="true"></i><span class="stack-name">AWS</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact CTA Band -->
+    <section class="cta-band">
+      <h2>Have a project in mind?</h2>
+      <p>I'm open to select projects, internships, and junior developer roles.</p>
       <a class="cta-button cta-primary" href="contact.html">
         <i class="fa-solid fa-envelope" aria-hidden="true"></i> Let's Talk
       </a>
-      <a class="cta-button" href="projects.html">
-        <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> View My Work
-      </a>
-    </div>
-  </section>
+    </section>
 
-  <section class="intro">
-    <h2>Building practical software. <span class="comment-slash">Solving real problems</span>.</h2>
-    <p>IT Software Development student focused on full-stack development,
-       application design and database-driven solutions.</p>
-  </section>
-
-  <section class="featured-projects">
-    <h2>Selected Project<span class="comment-slash">s</span>.</h2>
-    <div class="projects-grid">
-      <article class="project-card">
-        <img src="_images/indlela.png" alt="iNdlela event management dashboard">
-        <h3>iNdlela</h3>
-        <p>A practical event management solution for organizing and tracking events.</p>
-        <ul class="tag-list">
-          <li>ASP.NET Core</li>
-          <li>C#</li>
-          <li>SQL</li>
-        </ul>
-        <a href="https://github.com/mdkmotsuenyane/RaceDay" class="project-link">View Project</a>
-      </article>
-
-      <article class="project-card">
-        <img src="_images/secureiq.jpg" alt="SecureIQ Africa cybersecurity chatbot interface">
-        <h3>SecureIQ_Africa</h3>
-        <p>A cybersecurity awareness chatbot that improves security knowledge through natural language interactions, quick responses, and interactive quizzes.</p>
-        <ul class="tag-list">
-          <li>Python</li>
-          <li>NLP</li>
-        </ul>
-        <a href="https://github.com/mdkmotsuenyane/SecureIQ_Africa" class="project-link">View Project</a>
-      </article>
-    </div>
-    <a href="projects.html" class="project-link">Explore all projects &rarr;</a>
-  </section>
-
-  <section class="services">
-    <h2>What I <span class="comment-slash"> Do</span>.</h2>
-    <div class="card-grid">
-      <article class="card">
-        <i class="fa-solid fa-layer-group card-icon" aria-hidden="true"></i>
-        <h3>Full-Stack Development</h3>
-        <p>From front-end interfaces to back-end logic and databases I build complete, working features end to end.</p>
-      </article>
-      <article class="card">
-        <i class="fa-solid fa-pen-ruler card-icon" aria-hidden="true"></i>
-        <h3>Application Design</h3>
-        <p>Turning requirements into clear, usable software structure, flow, and interfaces that make sense.</p>
-      </article>
-      <article class="card">
-        <i class="fa-solid fa-database card-icon" aria-hidden="true"></i>
-        <h3>Database-Driven Solutions</h3>
-        <p>Schema design, queries, and data integrity reliable storage behind every application.</p>
-      </article>
-    </div>
-  </section>
-
-<section class="stack">
-  <h2>My <span class="comment-slash"> Stack</span>.</h2>
-  <ul class="stack-list">
-    <li tabindex="0"><i class="devicon-html5-plain colored" aria-hidden="true"></i><span class="stack-name">HTML</span></li>
-    <li tabindex="0"><i class="devicon-css3-plain colored" aria-hidden="true"></i><span class="stack-name">CSS</span></li>
-    <li tabindex="0"><i class="devicon-javascript-plain colored" aria-hidden="true"></i><span class="stack-name">JavaScript</span></li>
-    <li tabindex="0"><i class="devicon-python-plain colored" aria-hidden="true"></i><span class="stack-name">Python</span></li>
-    <li tabindex="0"><i class="devicon-java-plain colored" aria-hidden="true"></i><span class="stack-name">Java</span></li>
-    <li tabindex="0"><i class="devicon-csharp-plain colored" aria-hidden="true"></i><span class="stack-name">C#</span></li>
-    <li tabindex="0"><i class="devicon-php-plain colored" aria-hidden="true"></i><span class="stack-name">PHP</span></li>
-    <li tabindex="0"><i class="devicon-kotlin-plain colored" aria-hidden="true"></i><span class="stack-name">Kotlin</span></li>
-    <li tabindex="0"><i class="devicon-mysql-plain colored" aria-hidden="true"></i><span class="stack-name">MySQL</span></li>
-    <li tabindex="0"><i class="devicon-oracle-original colored" aria-hidden="true"></i><span class="stack-name">Oracle DB</span></li>
-    <li tabindex="0"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i><span class="stack-name">ASP.NET</span></li>
-    <li tabindex="0"><i class="devicon-dot-net-plain-wordmark colored" aria-hidden="true"></i><span class="stack-name">.NET Framework</span></li>
-    <li tabindex="0"><i class="devicon-docker-plain colored" aria-hidden="true"></i><span class="stack-name">Docker</span></li>
-    <li tabindex="0"><i class="devicon-git-plain colored" aria-hidden="true"></i><span class="stack-name">Git</span></li>
-    <li tabindex="0"><i class="devicon-github-original" aria-hidden="true"></i><span class="stack-name">GitHub</span></li>
-    <li tabindex="0"><i class="devicon-azure-plain colored" aria-hidden="true"></i><span class="stack-name">Azure</span></li>
-    <li tabindex="0"><i class="devicon-amazonwebservices-plain-wordmark colored" aria-hidden="true"></i><span class="stack-name">AWS</span></li>
-  </ul>
-</section>
-</main>
+  </main>
 
   <footer>
     <p>Copyright &copy; <span id="year">2027</span> MDK Motsuenyane. All rights reserved.</p>
