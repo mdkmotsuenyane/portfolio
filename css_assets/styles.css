@@ -391,7 +391,7 @@ header::after {
   color: var(--color-text);
 }
 
-/* Inline CV button — hidden on desktop (floating side tab is used instead) */
+/* Inline CV button — hidden on desktop */
 .cta-cv {
   display: none;
   border-color: var(--color-border);
@@ -2046,8 +2046,12 @@ body::before {
 
 .field label {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  gap: 6px;
+}
+
+.field label:has(.char-count) {
+  justify-content: space-between;
 }
 
 .char-count {
@@ -2129,7 +2133,7 @@ body::before {
 
   .field input,
   .field textarea {
-    font-size: 16px; /* prevents iOS Safari auto-zoom */
+    font-size: 16px;
     padding: 12px 14px;
   }
 
@@ -2144,6 +2148,108 @@ body::before {
   .social-button {
     width: 46px;
     height: 46px;
+  }
+}
+
+/* ============================================================
+   28. Mobile Contact Page Optimization
+   ============================================================ */
+@media (max-width: 720px) {
+  .contact-top {
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+  }
+
+  .contact-hero {
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .contact-hero h1 {
+    font-size: clamp(1.9rem, 8vw, 2.4rem);
+    margin-bottom: var(--space-xs);
+  }
+
+  .contact-hero p {
+    font-size: 0.92rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .contact-quick-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+  }
+
+  .contact-quick-actions .cta-button {
+    width: 100%;
+    padding: 11px 10px;
+    font-size: 0.85rem;
+    justify-content: center;
+  }
+
+  .contact-form {
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-lg);
+  }
+
+  .contact-form h2 {
+    font-size: 1.4rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .contact-form form {
+    gap: var(--space-sm);
+  }
+
+  .field input,
+  .field textarea {
+    font-size: 16px;
+    padding: 12px 14px;
+    background: var(--color-surface);
+    border-color: var(--color-border);
+  }
+
+  .field input::placeholder,
+  .field textarea::placeholder {
+    color: #7c7c90;
+  }
+
+  .field textarea {
+    min-height: 130px;
+  }
+
+  .field label {
+    font-size: 0.74rem;
+    letter-spacing: 0.06em;
+  }
+
+  .form-submit {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    margin-top: var(--space-xs);
+  }
+
+  .contact-social {
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .contact-social h2 {
+    font-size: 1.3rem;
+  }
+
+  .social-buttons {
+    gap: 10px;
+  }
+
+  .social-button {
+    width: 46px;
+    height: 46px;
+    font-size: 1.1rem;
   }
 }
 
